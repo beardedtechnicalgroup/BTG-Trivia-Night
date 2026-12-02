@@ -1,133 +1,118 @@
-<img src="assets/icon.png" alt="Trivia Night Logo" width="88" align="left" style="margin-right: 18px; border-radius: 16px;" />
+# BTG Pub Trivia Night
 
-# Trivia Night
+[![Version](https://img.shields.io/badge/version-1.0.0-b27eff?style=for-the-badge)](https://beardedtechnicalgroup.ca)
+[![Platform](https://img.shields.io/badge/platform-Windows%20x64-0078D6?style=for-the-badge&logo=windows)](https://beardedtechnicalgroup.ca)
+[![Runtime](https://img.shields.io/badge/runtime-Standalone%20Node.js%2022-339933?style=for-the-badge&logo=node.js)](https://nodejs.org)
+[![License](https://img.shields.io/badge/licensing-BTG%20Ed25519%20Lease-7fd49b?style=for-the-badge)](https://license.beardedtechnicalgroup.ca)
+[![Auto-Update](https://img.shields.io/badge/updates-BTG%20IIS%20Auto--Update-blueviolet?style=for-the-badge)](https://beardedtechnicalgroup.ca/downloads/Trivia/latest.yml)
 
-**Zero-Subscription Live Bar & Venue Trivia Server with 6,762 Built-In Questions, Big-Screen TV Display & Mobile QR Player buzzers.**
-
-[![Platform](https://img.shields.io/badge/Platform-Version%201.0-0ea5e9?style=for-the-badge)](#system-requirements)
-[![License Model](https://img.shields.io/badge/License-Perpetual%20%28Zero%20Subscription%29-10b981?style=for-the-badge)](https://beardedtechnicalgroup.ca/apps/camvault-monitor.html)
-[![Price](https://img.shields.io/badge/Price-%2449.99%20one-time-6366f1?style=for-the-badge)](https://buy.stripe.com/9B6bJ20m98SE9DX7hZ5EY04)
-[![Official Site](https://img.shields.io/badge/Website-beardedtechnicalgroup.ca-0284c7?style=for-the-badge)](https://beardedtechnicalgroup.ca/apps/camvault-monitor.html)
-
-<br clear="left"/>
-
----
-
-## Quick Links
-
-- **Official Product Page & Technical Specs:** [https://beardedtechnicalgroup.ca/apps/camvault-monitor.html](https://beardedtechnicalgroup.ca/apps/camvault-monitor.html)
-- **Instant License Purchase (1 Seat Included):** [Buy Trivia Night License ($49.99 one-time)](https://buy.stripe.com/9B6bJ20m98SE9DX7hZ5EY04)
-- **Browse Full BTG Software Catalog & Customer Reviews:** [https://beardedtechnicalgroup.ca/apps.html](https://beardedtechnicalgroup.ca/apps.html)
-
----
-
-![Trivia Night Main Interface](screenshots/screenshot-01.png)
-
-
-## Overview
-
-Lightweight trivia server with over 5000 trivia questions across 4 categories:
-True or False  |  Multiple Choice  |  Open Ended  |  Picture (who or what is this)
-
-Want to keep your clients engaged and having fun for next to no cost?  This is the program for you.
-- • Zero Recurring Fees: Pure Node.js with zero external runtime dependencies—own it outright with no monthly per-seat or per-event SaaS costs.
-- • 6,762 Built-In Questions Across 37 Categories: Includes True/False (2,298), Multiple Choice (2,221), Open-Ended (2,017), and Picture (226) questions, plus fact-group deduplication so the same fact never repeats in a night.
-- • Three Real-Time Synchronized Screens: Host console (/host), linked big-screen TV (/display) with dynamic QR codes and animated 5s/10s countdowns, and zero-download mobile play (/) with post-round answer reviews.
-- • Venue-Ready Reliability: Automatic mid-game crash recovery via state.json, room-only 4-character join codes, fuzzy-match grading hints (close) with + Always accept learning, and built-in Top-3 tie-breakers.
-
----
-
-## License Entitlements
-
-- **1 System License**
-- **Email / Webhook Downtime Alerts**
-- **Runs as Windows Background Service**
-- **Extra question packs ($4.99/ 2000 questions) Check apps page.**
-
-- **Instant Delivery:** Upon purchase confirmation, your installer download link and unique license key are delivered automatically via email.
-- **Offline-First Activation:** Cryptographically signed Ed25519 local lease files let you run in air-gapped venues, barns, shops, or live events without mandatory cloud check-ins.
-
----
-
-## System Requirements
-
-Windows computer, internet connection for clients.
+**BTG Pub Trivia Night** (`btg-trivia`) is a self-hosted, real-time multiplayer trivia platform built for pubs, bars, DJs, breweries, and live event hosts. Packaged as a single zero-dependency Windows executable (`BTG-Trivia.exe`), it powers three synchronized browser interfaces over Server-Sent Events (SSE): a **Host Console**, a **Big-Screen Venue Display**, and a **Mobile Player Web App**—with zero app downloads required for players.
 
 ---
 
 ## Screenshot Gallery
 
-### Screenshot 2
-![Trivia Night Screenshot 2](screenshots/screenshot-02.png)
+### Host Dashboard (Lobby & Question Bank Randomizer)
+![Host Dashboard](screenshots/host-dashboard.png)
 
-### Screenshot 3
-![Trivia Night Screenshot 3](screenshots/screenshot-03.png)
+### Host Question Control & Live Team Answers
+![Host Question Control](screenshots/host-question-control.png)
 
-### Screenshot 4
-![Trivia Night Screenshot 4](screenshots/screenshot-04.png)
+### Big-Screen Venue Display — Live Question & Corner Join QR
+![Big-Screen Display Question](screenshots/display-question.png)
 
-### Screenshot 5
-![Trivia Night Screenshot 5](screenshots/screenshot-05.png)
+### Big-Screen Venue Display — Live Standings Leaderboard
+![Big-Screen Display Leaderboard](screenshots/display-leaderboard.png)
 
-### Screenshot 6
-![Trivia Night Screenshot 6](screenshots/screenshot-06.png)
-
-### Screenshot 7
-![Trivia Night Screenshot 7](screenshots/screenshot-07.png)
-
-### Screenshot 8
-![Trivia Night Screenshot 8](screenshots/screenshot-08.png)
-
-### Screenshot 9
-![Trivia Night Screenshot 9](screenshots/screenshot-09.png)
-
-### Screenshot 10
-![Trivia Night Screenshot 10](screenshots/screenshot-10.png)
-
-### Screenshot 11
-![Trivia Night Screenshot 11](screenshots/screenshot-11.png)
-
-### Screenshot 12
-![Trivia Night Screenshot 12](screenshots/screenshot-12.png)
-
-### Screenshot 13
-![Trivia Night Screenshot 13](screenshots/screenshot-13.png)
-
-### Screenshot 14
-![Trivia Night Screenshot 14](screenshots/screenshot-14.png)
-
-### Screenshot 15
-![Trivia Night Screenshot 15](screenshots/screenshot-15.png)
-
-### Screenshot 16
-![Trivia Night Screenshot 16](screenshots/screenshot-16.png)
-
-### Screenshot 17
-![Trivia Night Screenshot 17](screenshots/screenshot-17.png)
-
-### Screenshot 18
-![Trivia Night Screenshot 18](screenshots/screenshot-18.png)
-
-### Screenshot 19
-![Trivia Night Screenshot 19](screenshots/screenshot-19.png)
-
-### Screenshot 20
-![Trivia Night Screenshot 20](screenshots/screenshot-20.png)
-
-### Screenshot 21
-![Trivia Night Screenshot 21](screenshots/screenshot-21.png)
-
-### Screenshot 22
-![Trivia Night Screenshot 22](screenshots/screenshot-22.png)
-
-### Screenshot 23
-![Trivia Night Screenshot 23](screenshots/screenshot-23.png)
+### Player Mobile Experience (430×844)
+<p align="center">
+  <img src="screenshots/player-mobile.png" alt="Player Mobile Screen" width="320" />
+</p>
 
 ---
 
-## Support, Feedback & Custom Engineering
+## Architecture: Host, Display & Player
 
-Developed and supported by **Bearded Technical Group**.
-- **Website:** [https://beardedtechnicalgroup.ca](https://beardedtechnicalgroup.ca)
-- **Software Catalog & Reviews:** [https://beardedtechnicalgroup.ca/apps.html](https://beardedtechnicalgroup.ca/apps.html)
-- **Issues & Feature Requests:** Open an issue in this repository or leave a review directly on our [Apps Portal](https://beardedtechnicalgroup.ca/apps.html).
+BTG Pub Trivia Night runs as a lightweight local HTTP + Server-Sent Events (SSE) server with built-in Node.js modules only:
+
+| Role | Route | Purpose |
+| :--- | :--- | :--- |
+| **Host Console** | `/host` | Password-protected control center for managing teams, randomizing tonight's deck from the 5,000+ question bank, advancing questions, reviewing/marking open-ended answers, taking breaks, importing question packs, and managing licensing & software updates. |
+| **Big-Screen Display** | `/display?t=<token>` | Linked from the Host Console via **Open display window** and dragged to a TV/projector (`F11`). Displays the lobby QR code + rotating 4-character **Game Code**, live questions & multiple-choice grids, animated **Take a break** screens, live leaderboards, and the final podium. |
+| **Player Mobile App** | `/` | Mobile-first web app where each table scans the QR code, enters the room-only 4-character game code, creates a team, submits answers (multiple choice, true/false, open-ended, or picture guesses), and reviews missed questions at the end of each round. |
+
+> **Anti-Remote Security:** The 4-character Game Code is displayed **only** on the linked Big-Screen Display (never on `/host` or in the QR payload) and resets every new event, preventing remote users outside the venue from joining.
+
+---
+
+## Installation (Windows Installer)
+
+1. Download and run **`BTG-Trivia-Setup.exe`** (Inno Setup 6 single-file installer).
+2. During setup, set your **Host Console Password** (stored securely in `%APPDATA%\BeardedTechnicalGroup\btg-trivia\data\config.json`).
+3. Launch **BTG Pub Trivia** from the Start Menu or Desktop shortcut.
+4. On first launch, your browser opens `/activate` to activate your PC with your **BTG License Key**.
+5. Once activated, log in at `http://localhost:3000/host` (or your configured public/LAN URL) and click **Open display window** to launch the TV screen.
+
+### Hosting for a Pub Venue
+- Set `publicUrl` in **Host → Settings** (e.g., `http://entertainme.onthewifi.com:3000` or your tunnel URL) so the QR code automatically points players to your venue address.
+- Forward TCP port `3000` (or use a reverse tunnel) and allow `BTG-Trivia.exe` through Windows Defender Firewall.
+- All mutable data (`config.json`, `questions.json`, `bank.json`, `packs-imported.json`, `images/`) lives in `%APPDATA%\BeardedTechnicalGroup\btg-trivia\data`.
+
+---
+
+## BTG Ed25519 Licensing & Automatic Updates
+
+### Ed25519 Machine-Bound Licensing
+- Protected by BTG's offline-capable **Ed25519 signed lease** system (`licensing.js`) bound to your machine's hardware ID (HWID) via `https://license.beardedtechnicalgroup.ca`.
+- Product ID: **`btg-trivia`**.
+- Includes background lease refresh and one-click **Deactivate This PC** in **Host → Settings** when migrating to a new laptop.
+
+### Automatic Background Updates (BTG IIS Standard)
+- Built-in zero-dependency `AutoUpdater` (`autoUpdater.js`) checks `https://beardedtechnicalgroup.ca/downloads/Trivia/latest.yml` **8 seconds after startup** (in packaged builds or when `BTG_TRIVIA_FORCE_AUTO_UPDATE=1`) and every **4 hours** thereafter.
+- Downloads newer installers in the background to `%APPDATA%\BeardedTechnicalGroup\btg-trivia\updates` with live progress tracking.
+- Enforces **SHA-512 (base64)** cryptographic integrity verification before staging or installing.
+- Host Console (**Settings → Software Updates** and top status banner) provides live version display, **Check for Updates**, download progress bar, and one-click **Install & Restart** (via a silent Inno Setup PowerShell helper that waits for `BTG-Trivia.exe` to exit, upgrades silently, and relaunches).
+
+---
+
+## Building From Source
+
+### Prerequisites
+- **Node.js 22+**
+- **Inno Setup 6** installed at `C:\Program Files (x86)\Inno Setup 6\ISCC.exe`
+
+### Commands
+
+```bash
+# Install build dependencies (esbuild + @yao-pkg/pkg)
+npm install
+
+# Run the development server
+npm start
+
+# Run automated auto-updater unit & lifecycle tests
+npm run test:updater
+
+# Full production build: esbuild bundle -> pkg exe -> Inno Setup installer -> latest.yml + web.config
+npm run build
+```
+
+### Build Outputs (`dist/`)
+- `dist/BTG-Trivia.exe` — Standalone Windows x64 executable with embedded web assets & 5,000+ question pack
+- `dist/BTG-Trivia-Setup.exe` — Single-file Inno Setup 6 Windows installer
+- `dist/latest.yml` — BTG IIS / `electron-updater` compatible YAML manifest with SHA-512 checksum
+- `dist/web.config` — IIS MIME type & `no-cache` configuration for `latest.yml`
+
+To publish a release to the BTG IIS download server:
+```powershell
+powershell -ExecutionPolicy Bypass -File scripts\deploy-update.ps1
+```
+
+See [FEATURES.md](FEATURES.md) for the complete categorized feature reference.
+
+---
+
+<p align="center">
+  <strong>Bearded Technical Group</strong> · <a href="https://beardedtechnicalgroup.ca">beardedtechnicalgroup.ca</a><br/>
+  Built for live venues, DJs, and unforgettable trivia nights.
+</p>
